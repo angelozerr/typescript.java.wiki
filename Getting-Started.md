@@ -1,7 +1,7 @@
 
 # Installation
 
-Update site: http://oss.opensagres.fr/typescript.ide/1.0.0-SNAPSHOT/
+See [Installation Update Site](Installation Update Site)
 
 # Preferences
 
