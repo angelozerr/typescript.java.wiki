@@ -1,7 +1,7 @@
 
 # Installation
 
-Update site: http://oss.opensagres.fr/typescript.java/1.0.0-SNAPSHOT/
+Update site: http://oss.opensagres.fr/typescript.ide/1.0.0-SNAPSHOT/
 
 # Preferences
 
