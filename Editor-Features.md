@@ -4,9 +4,15 @@ typescript.java uses the `JSDT Editor` to support `TypeScript`, `JSX`, (and `Jav
 
 ## Completion
 
+![TypeScript completion](images/TypeScriptCompletion.png)
+
 ## Hover
 
+![TypeScript hover](images/TypeScriptHover.png)
+
 ## Hyperlink
+
+![TypeScript hyperlink](images/TypeScriptHyperlink.png)
 
 ## Validation
 
