@@ -4,8 +4,9 @@
     - [Installation Update Site](Installation-Update-Site)
     - Features
       - [Completion](Editor-Features#completion)    
-      - [Hyperlink](Hyperlink)    
-      - [Hover](Hover)      
-      - [Code Folding](Hover)      
+      - [Hyperlink](Editor-Features#hyperlink)    
+      - [Hover](Editor-Features#hover)
+      - [Validation](Editor-Features#validation)            
+      - [Code Folding](Editor-Features#code-folding)      
 - **New and Noteworthy**
     - [1.0.0](New-and-Noteworthy-1.0.0)
