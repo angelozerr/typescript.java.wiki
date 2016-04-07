@@ -2,6 +2,10 @@
 - **TypeScript IDE**
     - [Getting Started](Getting-Started)
     - [Installation Update Site](Installation-Update-Site)
-    - [Editor Features](Editor-Features)
+    - Features
+      - [Completion](Editor-Features#completion)    
+      - [Hyperlink](Hyperlink)    
+      - [Hover](Hover)      
+      - [Code Folding](Hover)      
 - **New and Noteworthy**
     - [1.0.0](New-and-Noteworthy-1.0.0)
