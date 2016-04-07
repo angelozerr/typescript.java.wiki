@@ -14,6 +14,10 @@ typescript.java uses the `JSDT Editor` to support `TypeScript`, `JSX`, (and `Jav
 
 ![TypeScript hyperlink](images/TypeScriptHyperlink.png)
 
+## Code Folding
+
+Code is folded by using indentation (like VSCode)
+
 ## Validation
 
 ### Properties
