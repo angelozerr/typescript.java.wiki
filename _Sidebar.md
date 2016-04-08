@@ -11,6 +11,7 @@
       - [Hyperlink](Editor-Features#hyperlink)    
       - [Hover](Editor-Features#hover)
       - [Validation](Editor-Features#validation)            
-      - [Code Folding](Editor-Features#code-folding)      
+      - [Code Folding](Editor-Features#code-folding)
+      - [Formatting](Editor-Features#formatting)
 - **New and Noteworthy**
     - [1.0.0](New-and-Noteworthy-1.0.0)
