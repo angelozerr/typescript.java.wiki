@@ -3,8 +3,8 @@
     - [Getting Started](Getting-Started)
     - [Installation Update Site](Installation-Update-Site)
     - **Configuration**
-      - [Node](Node-Configuration)    
-      - [TypeScript](TypeScript-Configuration)    
+      - [Node](Configuration#configure-nodejs)    
+      - [TypeScript](Configuration#configure-typescript)    
     - **Editor**
       - [Completion](Editor-Features#completion)    
       - [Hyperlink](Editor-Features#hyperlink)    
