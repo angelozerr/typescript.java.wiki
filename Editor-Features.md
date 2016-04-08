@@ -22,7 +22,7 @@ TypeScript editor content can be folded. For having good performance, the foldin
 
 ## Formatting
 
-You can format your TypeScript code with `Ctrl+Shift+G` or use the menu `Source/Format`. The formatting ishaviour. done by calling `format` command of the tsserver. If you find a bug, with formatting, please check with VSCode if it has the same problem.
+You can format your TypeScript code with `Ctrl+Shift+G` or use the menu `Source/Format`. The formatting behaviour is done by calling `format` command of the tsserver. If you find a bug, with formatting, please check with VSCode if it has the same problem.
 
 ## Validation
 
