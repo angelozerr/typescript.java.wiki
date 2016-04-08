@@ -16,7 +16,7 @@ typescript.java uses the `JSDT Editor` to support `TypeScript`, `JSX`, (and `Jav
 
 ## Code Folding
 
-TypeScript editor content can be folded. For having good performance, the folding strategy doesn't use the TypeScript AST (to fold function, etc). The the folding strategy is basic and use indentation (like VSCode):
+TypeScript editor content can be folded. For having good performance, the folding strategy doesn't use the TypeScript AST (to fold function, etc) but fold the code according the indentation (like VSCode):
 
 ![TypeScript Code Folding](images/TypeScriptCodeFolding.png)
 
