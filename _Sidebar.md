@@ -2,7 +2,10 @@
 - **TypeScript IDE**
     - [Getting Started](Getting-Started)
     - [Installation Update Site](Installation-Update-Site)
-    - Features
+    - **Configuration**
+      - [Node](Node-Configuration)    
+      - [TypeScript](TypeScript-Configuration)    
+    - **Editor**
       - [Completion](Editor-Features#completion)    
       - [Hyperlink](Editor-Features#hyperlink)    
       - [Hover](Editor-Features#hover)
