@@ -6,7 +6,7 @@
     - **Configuration**
       - [Node](Configuration#configure-nodejs)    
       - [TypeScript](Configuration#configure-typescript)    
-    - [TypeScript Editor](Editor-Features)
+    - [Editor](Editor-Features)
       - [Completion](Editor-Features#completion)    
       - [Hyperlink](Editor-Features#hyperlink)    
       - [Hover](Editor-Features#hover)
