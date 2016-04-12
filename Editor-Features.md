@@ -24,6 +24,14 @@ TypeScript editor content can be folded. For having good performance, the foldin
 
 You can format your TypeScript code with `Ctrl+Shift+F` or use the menu `Source/Format`. The formatting behaviour is done by calling `format` command of the tsserver. If you find a bug, with formatting, please check with VSCode if it has the same problem.
 
+## Find references
+
+You can find references (for a method, property, etc) in project with `Ctrl+Shift+G` or use the menu `References/Project`
+
+![Find References In Project](images/TypeScriptFindReferencesInProject.png)
+
+Please note that today it exists a bug when tsserver is not started, search returns none result. Please do `Ctrl+Shift+G` several times by waiting for bug fix.
+
 ## Validation
 
 ### Properties
