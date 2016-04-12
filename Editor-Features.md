@@ -30,7 +30,7 @@ You can find references (for a method, property, etc) in project with `Ctrl+Shif
 
 ![Find References In Project](images/TypeScriptFindReferencesInProject.png)
 
-Please note that today it exists a bug when tsserver is not started, search returns none result. Please do `Ctrl+Shift+G` several times by waiting for bug fix.
+Please note that today it exists a bug when tsserver is not started, search returns none result. Please do `Ctrl+Shift+G` several times by waiting fix for [issue 46](https://github.com/angelozerr/typescript.java/issues/46).
 
 ## Validation
 
