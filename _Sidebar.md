@@ -13,5 +13,6 @@
       - [Validation](Editor-Features#validation)            
       - [Code Folding](Editor-Features#code-folding)
       - [Formatting](Editor-Features#formatting)
+      - [Find References](Editor-Features#find-references)      
 - **New and Noteworthy**
     - [1.0.0](New-and-Noteworthy-1.0.0)
