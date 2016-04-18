@@ -13,6 +13,7 @@
       - [Validation](Editor-Features#validation)            
       - [Code Folding](Editor-Features#code-folding)
       - [Formatting](Editor-Features#formatting)
+      - [Mark Occurrences](Editor-Features#mark-occurrences)      
       - [Find References](Editor-Features#find-references)
     - [Project Explorer](Project-Explorer)            
 - **New and Noteworthy**
