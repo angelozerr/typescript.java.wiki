@@ -24,21 +24,21 @@ TypeScript editor content can be folded. For having good performance, the foldin
 
 You can format your TypeScript code with `Ctrl+Shift+F` or use the menu `Source/Format`. The formatting behaviour is done by calling `format` command of the tsserver. If you find a bug, with formatting, please check with VSCode if it has the same problem.
 
-## Find References
-
-You can find references (for a method, property, etc) in project with `Ctrl+Shift+G` or use the menu `References/Project`
-
-![Find References In Project](images/TypeScriptFindReferencesInProject.png)
-
-Please note that today it exists a bug when tsserver is not started, search returns none result. Please do `Ctrl+Shift+G` several times by waiting fix for [issue 46](https://github.com/angelozerr/typescript.java/issues/46).
-
 ## Mark Occurrences
 
 When you select a variable, method, type, etc, TypeScript editor is able to `mark occurrences`:
 
 ![Mark Occurrences](images/TypeScriptMarkOccurrences.png)
 
-Please note that `mark occurrences` is done asynchronously in order to avoid freezing Eclipse. It means that with a big project, the `mark occurrences` doesn't work as long as tsserver is not initialized.  
+Please note that `mark occurrences` is done asynchronously in order to avoid freezing Eclipse. It means that with a big project, the `mark occurrences` doesn't work as long as tsserver is not initialized. 
+
+## Find References
+
+You can find references (for a method, property, etc) in project with `Ctrl+Shift+G` or use the menu `References/Project`
+
+![Find References In Project](images/TypeScriptFindReferencesInProject.png)
+
+Please note that today it exists a bug when tsserver is not started, search returns none result. Please do `Ctrl+Shift+G` several times by waiting fix for [issue 46](https://github.com/angelozerr/typescript.java/issues/46). 
 
 ## Validation
 
