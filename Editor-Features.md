@@ -40,6 +40,24 @@ You can find references (for a method, property, etc) in project with `Ctrl+Shif
 
 Please note that today it exists a bug when tsserver is not started, search returns none result. Please do `Ctrl+Shift+G` several times by waiting fix for [issue 46](https://github.com/angelozerr/typescript.java/issues/46). 
 
+## Outline
+
+### Outline View
+
+Standard `Outline` is filled with TypeScript elements:
+
+![TypeScript Outline](images/TypeScriptOutline.png)
+
+Please note that this outline is filled asynchronously to avoid freezing Eclipse. For large project, this outline can takes time.
+
+### Quick Outline
+
+You can search quickly classes, methods, etc with the `Quick Outline` available with with `Ctrl+O` or use the menu `Navigate/Quick Outline`.
+
+![TypeScript Quick Outline](images/TypeScriptQuickOutline.png)
+
+Please note that this quick outline share the same TypeScript elements than Outline. It is filled when Outline is filled.
+
 ## Validation
 
 ### Properties

@@ -15,6 +15,7 @@
       - [Formatting](Editor-Features#formatting)
       - [Mark Occurrences](Editor-Features#mark-occurrences)      
       - [Find References](Editor-Features#find-references)
+      - [Outline](Editor-Features#outline)
     - [Project Explorer](Project-Explorer)            
 - **New and Noteworthy**
     - [1.0.0](New-and-Noteworthy-1.0.0)
