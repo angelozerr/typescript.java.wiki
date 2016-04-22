@@ -9,4 +9,4 @@ TypeScript IDE provides 2 Update Site for install it :
 
 Update site for 1.0.0-SNAPSHOT is available at http://oss.opensagres.fr/typescript.ide/1.0.0-SNAPSHOT/
 
-See [New and Noteworthy](New-and-Noteworthy-1.2.0) for more information.
+See [New and Noteworthy](New-and-Noteworthy-1.0.0) for more information.
