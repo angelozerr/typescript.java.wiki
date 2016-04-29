@@ -10,7 +10,7 @@ For `TypeScript IDE`, an Eclipse project is a TypeScript project if it contains 
 
  * it searches `tsconfig.json` file inside the `root project` and `/src` folder. If a  `tsconfig.json` file exists in those locations, the project has `TypeScript Nature`.
 
-  * if `tsconfig.json` is not found in the default location, you can add one or several folders of your project by using [TypeScript Build Path](#what-is-build-path).
+ * if `tsconfig.json` is not found in the default location, you can add one or several folders of your project by using [TypeScript Build Path](#what-is-build-path).
   
 When a project has `TypeScript Nature`:
 
