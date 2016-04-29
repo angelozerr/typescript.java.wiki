@@ -10,3 +10,7 @@ So why developping an another Eclipse plugin for [TypeScript](https://www.typesc
 # Installation
 
 See [Installation Update Site](Installation Update Site)
+
+# Configuration
+
+See [Configuration](Configuration)
