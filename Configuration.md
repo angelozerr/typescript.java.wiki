@@ -26,3 +26,12 @@ You can use
 ## Compiler
 
 ![Configure TypeScript Compiler](images/ConfigureTypeScriptCompiler.png)
+
+# Configure Build Path
+
+If you wish to :
+
+ * validate your ts files when you save your editor.
+ * compile your ts files.
+ 
+ Please see [Build Path](TypeScript-BuildPath) section.
