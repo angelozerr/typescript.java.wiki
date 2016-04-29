@@ -6,7 +6,7 @@
     - **Configuration**
       - [Build Path](TypeScript-BuildPath)    
       - [TypeScript](Configuration#configure-typescript)
-      - [Node](Configuration#configure-nodejs)
+      - [Node.js](Configuration#configure-nodejs)
     - [Editor](Editor-Features)
       - [Completion](Editor-Features#completion)    
       - [Hyperlink](Editor-Features#hyperlink)    
