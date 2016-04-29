@@ -26,13 +26,25 @@ Please note that `TypeScript IDE` doesn't need `TypeScript Nature` if you wish t
 
 ## What is Build Path?
 
-When a project is loaded, `TypeScript IDE` searches `tsconfig.json` inside root project and `/src` folder. If a  `tsconfig.json` file exists in this location, the project has `TypeScript Nature` but you could have not this rule in your Eclipse project.
+When a project is loaded, `TypeScript IDE` searches `tsconfig.json` inside root project and `/src` folder. If a  `tsconfig.json` file exists in this location, the project has `TypeScript Nature` but you could have not this rule in your Eclipse project. 
 
-TypeScript `Build Path` is a list of folders which contains a `tsconfig.json' file in the root folder. `Build Path` is used for:
+If you are in this case, you must configure `Build Path` by setting where your(s) `tsconfig.json` are hosted. TypeScript `Build Path` is a list of folders which contains a `tsconfig.json` file in the root folder. `Build Path` is used for:
 
- * Know if the Eclipse project is a TypeScript project. (No nature, TypeScript menu).
+ * `TypeScript Nature`.
  * Compilation
  * Validation
+
+Here a demo with add/remove `Build Path`:
+
+![Demo With Build Path](images/DemoWithBuildPath.gif]
+ 
+### Add Build Path
+
+To add `Build Path`, select your custom folder which contains your `tsconfig.json`, open contextual menu and select `Add to TypeScript BuildPath...`
+
+### Remove Build Path
+
+To remove `Build Path`, select your custom folder which contains your `tsconfig.json`, open contextual menu and select `Remove to TypeScript BuildPath...`
  
 ### Default Build Path
 
@@ -40,4 +52,8 @@ TODO : manage default build path with UI preferences to add other default folder
 
 ## Compilation
 
+TODO: working on this issue.
+
 ## Validation
+
+Working but I think more and more to remove WTP Validator which is very slow because it loop for the whole files of the project when "Validation Builder" is activated.
