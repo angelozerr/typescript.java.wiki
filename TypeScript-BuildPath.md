@@ -36,7 +36,7 @@ If you are in this case, you must configure `Build Path` by setting where your(s
 
 Here a demo with add/remove `Build Path`:
 
-![Demo With Build Path](images/DemoWithBuildPath.gif]
+![Demo With Build Path](images/DemoWithBuildPath.gif)
  
 ### Add Build Path
 
