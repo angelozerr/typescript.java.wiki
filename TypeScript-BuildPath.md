@@ -2,7 +2,7 @@
 
 ## TypeScript nature
 
-In a lot of Eclipse plugins (JDT, JSDT, other TypeScript plugins), they use `Eclipse Nature` which is used to show some menus if the project has some nature.
+In a lot of Eclipse plugins (JDT, JSDT, other TypeScript plugins), they use `Eclipse Nature` which is used to for instance showing some menus according the nature of the Eclipse project.
 
 `TypeScript IDE` doesn't use `Eclipse Nature` because a TypeScript project can be created with other IDE like VSCode, Atom, WebStorm, etc.
 
