@@ -3,7 +3,7 @@
     - [Getting Started](Getting-Started)
 	- [Why TypeScript IDE](Why-TypeScript-IDE)    
     - [Installation Update Site](Installation-Update-Site)
-    - **Configuration**
+    - [Configuration](Configuration)
       - [Build Path](TypeScript-BuildPath)    
       - [TypeScript](Configuration#configure-typescript)
       - [Node.js](Configuration#configure-nodejs)
