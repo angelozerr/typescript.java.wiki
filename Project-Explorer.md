@@ -29,3 +29,11 @@ You can hide the `app.js` and `app.js.map` which are hosted in the same folder t
 To do that, you must check the `TypeScript filter` (available with the `Custom View menu`):
 
 ![Compiled Files Custom View Filters Tab](images/CompiledFilesCustomViewMenuFiltersTab.png)
+
+## TypeScript Resources
+
+When your project follows the [TypeScript Nature](https://github.com/angelozerr/typescript.java/wiki/TypeScript-BuildPath#typescript-nature) rule, the `Project Explorer` displays the `TypeScript Resources` node:
+
+![TypeScript Nature Inside Project Explorer](images/TypeScriptNatureInsideProjectExplorer.png)
+
+See [Build Path](https://github.com/angelozerr/typescript.java/wiki/TypeScript-BuildPath#what-is-build-path) for more information.
