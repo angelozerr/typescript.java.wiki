@@ -44,7 +44,7 @@ To add `Build Path`, select your custom folder which contains your `tsconfig.jso
 
 ![TypeScript Build Path Add Menu](images/TypeScriptBuildPathAddMenu.png)
 
-If your selected folder doesn't contains a `tsconfig.json` file in the root, it opens a dialog which searches folders which contains `tsconfig.json` files that you can selected:
+If your selected folder doesn't contains a `tsconfig.json` file in the root, it opens a dialog which searches folders which contains `tsconfig.json` files that you can select:
 
 ![TypeScript Build Path Add Dialog](images/TypeScriptBuildPathAddDialog.png)
 
