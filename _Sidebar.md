@@ -4,8 +4,9 @@
 	- [Why TypeScript IDE](Why-TypeScript-IDE)    
     - [Installation Update Site](Installation-Update-Site)
     - **Configuration**
-      - [Node](Configuration#configure-nodejs)    
-      - [TypeScript](Configuration#configure-typescript)    
+      - [BuildPath](TypeScript-BuildPath)    
+      - [TypeScript](Configuration#configure-typescript)
+      - [Node](Configuration#configure-nodejs)
     - [Editor](Editor-Features)
       - [Completion](Editor-Features#completion)    
       - [Hyperlink](Editor-Features#hyperlink)    
