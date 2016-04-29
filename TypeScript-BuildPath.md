@@ -17,7 +17,8 @@ TODO : manage that with UI preferences to add other default folder.
 When a project has `TypeScript Nature`:
 
  * it display `TypeScript Resources` in the root of project inside the `Project Explorer`:
- 
+
+![TypeScript Nature Inside Project Explorer](images/TypeScriptNatureInsideProjectExplorer.png) 
  * the `TypeScript` menu item of the project properties is shown:
 
 ## What is Build Path?
