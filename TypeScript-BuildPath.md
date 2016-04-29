@@ -18,8 +18,11 @@ When a project has `TypeScript Nature`:
 
  * it display `TypeScript Resources` in the root of project inside the `Project Explorer`:
 
-![TypeScript Nature Inside Project Explorer](images/TypeScriptNatureInsideProjectExplorer.png) 
+![TypeScript Nature Inside Project Explorer](images/TypeScriptNatureInsideProjectExplorer.png)
+ 
  * the `TypeScript` menu item of the project properties is shown:
+
+![TypeScript Nature Inside Project Properties](images/TypeScriptNatureInsideProjectProperties.png)
 
 ## What is Build Path?
 
