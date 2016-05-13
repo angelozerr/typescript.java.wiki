@@ -5,12 +5,14 @@ It exists 2 famous `Eclipse TypeScript` which works well:
  * [TypEcs](http://typecsdev.com/).
  * [Eclipse TypeScript](https://github.com/palantir/eclipse-typescript).
  
-So why developping an another Eclipse plugin for [TypeScript](https://www.typescriptlang.org/). What is the difference between [typescript.java](https://github.com/angelozerr/typescript.java) and those 2 existing plugins? Please read [Why TypeScript IDE?](Why-TypeScript-IDE) for more information.
+So why developing an another Eclipse plugin for [TypeScript](https://www.typescriptlang.org/). What is the difference between [typescript.java](https://github.com/angelozerr/typescript.java) and those 2 existing plugins? The main motivation is to support [Angular2](https://angular.io/) inside Eclipse which uses [tsconfig.json](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) with [Angular2 Eclipse](https://github.com/angelozerr/angular2-eclipse).
 
-`TypeScript IDE` provides several features:
+Please read [Why TypeScript IDE?](Why-TypeScript-IDE) for more information.
 
- * a [TypeScript Editor](Editor-Features) with completion, hover, etc
- * compilation [TypeScript Editor](Editor-Features) with completion, hover, etc
+`TypeScript IDE` provides 2 main features:
+
+ * a [TypeScript Editor](Editor-Features) which provides TypeScript completion, validation hover, etc for TypeScript files (`*.ts`), JSX files (`*.jsx`/`*.tsx`) and even simple JavaScript file since TypeScript 1.8 supports it (Salsa).
+ * a [TypeScript Compiler](TypeScript-Compiler) to [compile on save](TypeScript-Compiler#compile-on-save), or [build on save](TypeScript-Compiler#build-on-save) TypeScript `*.ts`/`*.tsx` files to emited `*.js`/`*.js.map` files
 
 # Installation
 
