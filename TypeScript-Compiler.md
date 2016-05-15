@@ -13,8 +13,10 @@ Do `Run As -> Compile TypeScript`
 
 To compile/build on save you need to enable `Compile on save?` in the project properties `TypeScript/Compiler`:
 
-![CompileOnSave Add Builder](images/CompileOnSaveAddBuilder.png)
+![Add TypeScript Builder](images/CompileOnSaveAddTypeScriptBuilder.png)
 
+Please note that `TypeScript` menu item appears if your project is a TypeScript project. See [BuildPath](TypeScript-BuildPath) for more information.
+ 
 This action add the `TypeScript Builder` to the project:
 
 ![CompileOnSave TypeScript Builder](images/imagesCompileOnSaveTypeScriptBuilder.png)
