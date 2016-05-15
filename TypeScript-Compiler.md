@@ -25,7 +25,7 @@ Please note that `TypeScript` menu item appears if your project is a TypeScript 
  
 This action add the `TypeScript Builder` to the project:
 
-![CompileOnSave TypeScript Builder](images/imagesCompileOnSaveTypeScriptBuilder.png)
+![CompileOnSave TypeScript Builder](imagesCompileOnSaveTypeScriptBuilder.png)
 
 After that you need to activate `Project / Build Automatically`:
 
