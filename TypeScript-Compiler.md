@@ -7,7 +7,13 @@
 
 ## With Launch
 
-Do `Run As -> Compile TypeScript`
+If you select `tsconfig.json`, you can do `Run As -> Compile TypeScript` to execute `tsc` with the given TypeScript project to compile ts files:
+
+![LaunchCompileRunAs](images/LaunchCompileRunAs.png)
+ 
+If you wish to use `watch mode` of `tsc`, you can add watch property in the tsconfig.json:
+ 
+![LaunchCompileRunAs](images/LaunchCompileRunAsWatch.png)
 
 ## On save
 
