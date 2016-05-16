@@ -2,8 +2,8 @@
 
 `TypeScript IDE` provides 2 means to compile ts files : 
 
- * [with a launch](with-launch) `Run As -> Compile TypeScript`.
- * [compile/build on save](on-save) when ts file is saved. 
+ * [with a launch](#with-launch) `Run As -> Compile TypeScript`.
+ * [compile/build on save](#on-save) when ts file is saved. 
 
 ## With a Launch
 
