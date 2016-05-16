@@ -2,30 +2,30 @@
 
 `TypeScript IDE` provides 2 means to compile ts files : 
 
- * with a launch `Run As -> Compile TypeScript`.
- * when ts file is saved (compile/build on save). 
+ * [with a launch](with-launch) `Run As -> Compile TypeScript`.
+ * [compile/build on save](on-save) when ts file is saved. 
 
-## With Launch
+## With a Launch
 
 If you select `tsconfig.json`, you can do `Run As -> Compile TypeScript` to execute `tsc` with the given TypeScript project to compile ts files:
 
 ![LaunchCompileRunAs](images/LaunchCompileRunAs.png)
  
-If you wish to use `watch mode` of `tsc`, you can add watch property in the tsconfig.json:
+If you wish to use `watch mode` with `tsc`, you can add watch property in the tsconfig.json:
  
 ![LaunchCompileRunAs](images/LaunchCompileRunAsWatch.png)
 
+Please note that `watch mode` doesn't work if you add new ts file. You need to stop the process and restart it.
+
 ## On save
 
-To compile/build on save you need to enable `Compile on save?` in the project properties `TypeScript/Compiler`:
+If your project is a [TypeScript project](TypeScript-BuildPath), you must enable `Compile on save?` from the project properties `TypeScript/Compiler`:
 
 ![Add TypeScript Builder](images/CompileOnSaveAddTypeScriptBuilder.png)
-
-Please note that `TypeScript` menu item appears if your project is a TypeScript project. See [BuildPath](TypeScript-BuildPath) for more information.
  
-This action add the `TypeScript Builder` to the project:
+This action adds the `TypeScript Builder` to your project:
 
-![CompileOnSave TypeScript Builder](imagesCompileOnSaveTypeScriptBuilder.png)
+![CompileOnSave TypeScript Builder](images/CompileOnSaveTypeScriptBuilder.png)
 
 After that you need to activate `Project / Build Automatically`:
 
@@ -43,7 +43,7 @@ Here a demo with compile on save:
 
 ### Build on save
 
-Build on save means compile the whole ts file of tsconfig.json when a ts file (which belongs to tsconfig.json) is saved. Pay attention, it can be slow, but if you use "outFile" insid eyour tsconfig.json, it can be helpful.
+Build on save means compile the whole ts file of tsconfig.json when a ts file (which belongs to tsconfig.json) is saved. Pay attention, it can be slow, but if you use "outFile" inside your tsconfig.json, it can be helpful.
 
 Here a demo with build on save:
 
