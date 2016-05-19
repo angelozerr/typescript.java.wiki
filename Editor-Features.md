@@ -6,6 +6,10 @@ typescript.java uses the `JSDT Editor` to support `TypeScript`, `JSX`, (and `Jav
 
 ![TypeScript completion](images/TypeScriptCompletion.png)
 
+Here a demo with TypeScript completion:
+
+![TypeScript completion demo](images/TypeScriptCompletionDemo.gif)
+
 ## Hover
 
 ![TypeScript hover](images/TypeScriptHover.png)
