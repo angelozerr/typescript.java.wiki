@@ -21,7 +21,7 @@ Please note that `watch mode` doesn't work if you add new ts file. You need to s
 
 If your project is a [TypeScript project](TypeScript-BuildPath), you must enable `Compile on save?` from the project properties `TypeScript/Compiler`:
 
-![Add TypeScript Builder](images/CompileOnSaveAddTypeScriptBuilder.png)
+![Add TypeScript Builder](images/EnableTypeScriptBuilder.png.png)
  
 This action adds the `TypeScript Builder` to your project:
 
