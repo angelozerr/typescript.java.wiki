@@ -28,6 +28,12 @@ TypeScript editor content can be folded. For having good performance, the foldin
 
 You can format your TypeScript code with `Ctrl+Shift+F` or use the menu `Source/Format`. The formatting behaviour is done by calling `format` command of the tsserver. If you find a bug, with formatting, please check with VSCode if it has the same problem.
 
+### Preferences
+
+By default, editor and formatter options uses the default config of tsserver. But if you wish you can configure editor and formatter options for TypeScript editor with `TypeScript / Editor / Formatter` project preferences:
+
+![TypeScript Formatter Preferences](images/TypeScriptFormatterPreferences.png)
+
 ## Mark Occurrences
 
 When you select a variable, method, type, etc, TypeScript editor is able to `mark occurrences`:
