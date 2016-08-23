@@ -24,4 +24,5 @@
     - [Debugging](TypeScript-Debugging)    
     - [Project Explorer](Project-Explorer)            
 - **New and Noteworthy**
-    - [1.0.0](New-and-Noteworthy-1.0.0)
+    - [1.1.0](New-and-Noteworthy-1.1.0)
+    - [1.0.0](New-and-Noteworthy-1.0.0)    
