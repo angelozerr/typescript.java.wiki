@@ -8,6 +8,7 @@
       - [TypeScript](Configuration#configure-typescript)
       - [Node.js](Configuration#configure-nodejs)
     - **Editors**
+      - [JSX Editor](JSX-Editor-Features)    
       - [TypeScript Editor](Editor-Features)
         - [Completion](Editor-Features#completion)    
         - [Hyperlink](Editor-Features#hyperlink)    
