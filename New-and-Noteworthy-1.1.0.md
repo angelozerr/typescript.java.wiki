@@ -10,9 +10,16 @@ Provides a [JSX Editor](JSX-Editor-Features) with JSX syntax coloration:
 
 ## TypeScript Editor
 
+
+### Syntax coloration
+
 Syntax coloration for:
 
  * `ES7 Decorators` with gray color.
  * `TypeScript keywords`.
 
 ![TypeScript Syntax Color For KeyWords And Decorator](images/TypeScriptSyntaxColorForKeyWordsAndDecorator.png)
+
+### Import Folding
+
+![Import Folding](images/TypeScriptCodeFoldingImport.png)
