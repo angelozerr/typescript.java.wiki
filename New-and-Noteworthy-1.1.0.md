@@ -23,3 +23,17 @@ Syntax coloration for:
 ### Import Folding
 
 ![Import Folding](images/TypeScriptCodeFoldingImport.png)
+
+## TypeScript Outline
+
+### Link With Editor
+
+`Link With Editor` (which is available by default) gives the capability to synchronize the cursor of the active TypeScript editor with the outline to select the well tree item:
+
+![TypeScript Outline Link With Editor](images/TypeScriptOutlineLinkWithEditor.png)
+
+### Collapse All
+
+`Collapse All` action gives the capability to collapse all the tree of the outline:
+
+![TypeScript Outline Collapse All](images/TypeScriptOutlineCollapseAll.png)

@@ -60,6 +60,18 @@ Standard `Outline` is filled with TypeScript elements:
 
 Please note that this outline is filled asynchronously to avoid freezing Eclipse. For large project, this outline can takes time.
 
+#### Link With Editor
+
+`Link With Editor` (which is available by default) gives the capability to synchronize the cursor of the active TypeScript editor with the outline to select the well tree item:
+
+![TypeScript Outline Link With Editor](images/TypeScriptOutlineLinkWithEditor.png)
+
+#### Collapse All
+
+`Collapse All` action gives the capability to collapse all the tree of the outline:
+
+![TypeScript Outline Collapse All](images/TypeScriptOutlineCollapseAll.png)
+
 ### Quick Outline
 
 You can search quickly classes, methods, etc with the `Quick Outline` available with with `Ctrl+O` or use the menu `Navigate/Quick Outline`.
