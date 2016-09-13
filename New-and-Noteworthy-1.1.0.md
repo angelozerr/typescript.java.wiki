@@ -24,6 +24,18 @@ Syntax coloration for:
 
 ![Import Folding](images/TypeScriptCodeFoldingImport.png)
 
+### Template (Snippet)
+
+Template are now available:
+
+ * for TypeScript:
+
+![TypeScript Template](images/TypeScriptTemplateSnippetDemo.gif)
+ 
+  * for React
+  
+![React Template](images/ReactTemplateSnippetDemo.gif)  
+
 ## TypeScript Outline
 
 ### Link With Editor
