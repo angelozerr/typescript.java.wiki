@@ -10,7 +10,8 @@
     - **Editors**
       - [JSX Editor](JSX-Editor-Features)    
       - [TypeScript Editor](Editor-Features)
-        - [Completion](Editor-Features#completion)    
+        - [Completion](Editor-Features#completion)
+        - [Templates](Editor-Features#templates)        
         - [Hyperlink](Editor-Features#hyperlink)    
         - [Hover](Editor-Features#hover)
         - [Validation](Editor-Features#validation)            

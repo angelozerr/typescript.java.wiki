@@ -10,6 +10,22 @@ Here a demo with TypeScript completion:
 
 ![TypeScript completion demo](images/TypeScriptCompletionDemo.gif)
 
+## Templates
+
+Templates are available:
+
+ * for TypeScript:
+
+![TypeScript Template](images/TypeScriptTemplateSnippetDemo.gif)
+ 
+ * for React
+  
+![React Template](images/ReactTemplateSnippetDemo.gif)  
+
+You can import, update templates with `JavaScript / TypeScript / Editor / Template` preferences page:
+
+![Template Preference Page](images/TemplatePreferencePage.png)
+
 ## Hover
 
 ![TypeScript hover](images/TypeScriptHover.png)

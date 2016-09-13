@@ -26,13 +26,13 @@ Syntax coloration for:
 
 ### Template (Snippet)
 
-Template are now available:
+Templates are now available:
 
  * for TypeScript:
 
 ![TypeScript Template](images/TypeScriptTemplateSnippetDemo.gif)
  
-  * for React
+  * for [Reactjs](https://facebook.github.io/react/). It is based on [VS Code Reactjs snippets](https://github.com/xabikos/vscode-react).
   
 ![React Template](images/ReactTemplateSnippetDemo.gif)  
 
