@@ -2,6 +2,16 @@
 
 Here's a list of the most noteworthy things in the typescript.java `1.1.0` release which is available for download since ?. You can see [issues for 1.1.0](https://github.com/angelozerr/typescript.java/milestones/1.1.0) 
 
+## TypeScript 2.0.3
+
+[TypeScript 2.0.3](https://github.com/Microsoft/TypeScript/releases/tag/v2.0.3) is available as embed TypeScript. To use it, go to the project preferences `TypeScript / Server`:
+
+![Use TypeScript 2 As Server](images/UseTypeScript2AsServer.png)
+
+Don't forget to to the same thing for compiler with project preferences `TypeScript / Compiler`.
+
+If you have installed an old version of typescript.java, you must change this preference with 2.0.3 otherwise TypeScript used for server and compiler will be 1.8.10.
+
 ## JSX Editor
 
 Provides a [JSX Editor](JSX-Editor-Features) with JSX syntax coloration:
@@ -9,7 +19,6 @@ Provides a [JSX Editor](JSX-Editor-Features) with JSX syntax coloration:
 ![JSX Editor](images/JSXEditor.png)
 
 ## TypeScript Editor
-
 
 ### Syntax coloration
 
