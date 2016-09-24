@@ -8,6 +8,26 @@ If you have install JSON Editors with Eclipse Neon
 
 you will have an editor for `tsconfig.json`
 
+## Editor
+
+TSConfig editor provides several pages to manage tsconfig.json options with UI:
+
+ * `Overview` page
+ 
+![Overview page](images/TSConfigEditorOverviewPage.png)
+ 
+ * `Files` page
+ 
+![Files page](images/TSConfigEditorFilesPage.png)
+
+ * `Output` page
+ 
+![Output page](images/TSConfigEditorOutputPage.png)
+
+ * `Source` page
+ 
+![Source page](images/TSConfigEditorSourcePage.png)
+
 ## Completion
 
 Here a sample with completion for `tsconfig.json`:

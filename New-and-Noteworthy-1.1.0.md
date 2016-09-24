@@ -58,3 +58,23 @@ Templates are now available:
 `Collapse All` action gives the capability to collapse all the tree of the outline:
 
 ![TypeScript Outline Collapse All](images/TypeScriptOutlineCollapseAll.png)
+
+## TSConfig Editor
+
+[TSConfig Editor](TSConfig-Editor-Features) was improved to provide several pages to manage tsconfig.json options with UI:
+
+ * `Overview` page
+ 
+![Overview page](images/TSConfigEditorOverviewPage.png)
+ 
+ * `Files` page
+ 
+![Files page](images/TSConfigEditorFilesPage.png)
+
+ * `Output` page
+ 
+![Output page](images/TSConfigEditorOutputPage.png)
+
+ * `Source` page
+ 
+![Source page](images/TSConfigEditorSourcePage.png)
