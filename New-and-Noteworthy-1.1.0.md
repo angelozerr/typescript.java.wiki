@@ -78,3 +78,9 @@ Templates are now available:
  * `Source` page
  
 ![Source page](images/TSConfigEditorSourcePage.png)
+
+## TypeScript Resources
+
+[TypeScript Resources](Project-Explorer#typescript-resources) display the version of TypeScript used to consume `tsc` and `tsserver` which is [configured](Configuration#configure-typescript):
+
+![TypeScript Resources Version](images/TypeScriptResourcesVersion.png)
