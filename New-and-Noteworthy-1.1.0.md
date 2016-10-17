@@ -84,3 +84,9 @@ Templates are now available:
 [TypeScript Resources](Project-Explorer#typescript-resources) display the version of TypeScript used to consume `tsc` and `tsserver` which is [configured](Configuration#configure-typescript):
 
 ![TypeScript Resources Version](images/TypeScriptResourcesVersion.png)
+
+## Launch
+
+UI launch for tsc:
+
+![TypeScriptCompile UI Launch](images/TypeScriptCompileUILaunch.png)
