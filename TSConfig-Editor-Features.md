@@ -15,6 +15,10 @@ TSConfig editor provides several pages to manage tsconfig.json options with UI:
  * `Overview` page
  
 ![Overview page](images/TSConfigEditorOverviewPage.png)
+
+The compiler section gives you the capability to **see and choose** your `TypeScript version` and `nodejs` executable:
+
+![Change TypeScript version](images/TSConfigEditorChangeTypeScriptVersion.png)
  
  * `Files` page
  

@@ -8,9 +8,6 @@ Here's a list of the most noteworthy things in the typescript.java `1.1.0` relea
 
 ![Use TypeScript 2 As Server](images/UseTypeScript2AsServer.png)
 
-Don't forget to to the same thing for compiler with project preferences `TypeScript / Compiler`.
-
-If you have installed an old version of typescript.java, you must change this preference with 2.0.3 otherwise TypeScript used for server and compiler will be 1.8.10.
 
 ## JSX Editor
 
@@ -66,6 +63,10 @@ Templates are now available:
  * `Overview` page
  
 ![Overview page](images/TSConfigEditorOverviewPage.png)
+
+The compiler section gives you the capability to **see and choose** your `TypeScript version` and `nodejs` executable:
+
+![Change TypeScript version](images/TSConfigEditorChangeTypeScriptVersion.png)
  
  * `Files` page
  
