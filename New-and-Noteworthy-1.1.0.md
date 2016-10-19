@@ -56,6 +56,16 @@ Templates are now available:
 
 ![TypeScript Outline Collapse All](images/TypeScriptOutlineCollapseAll.png)
 
+### Outline as Tree
+
+The `TypeScript Outline` is filled with `navbar` tsserver command:
+
+![Outline with navbar](images/TypeScriptOutlineWithTSOld.png)
+
+`TypeScript 2.0.6` provides a new `navtree` command which gives the capability to display TypeScript items as tree. If you consume `TypeScript 2.0.6`, the Outline will be filled like this:
+
+![Outline with navtree](images/TypeScriptOutlineWithTS2.0.6.png)
+
 ## TSConfig Editor
 
 [TSConfig Editor](TSConfig-Editor-Features) was improved to provide several pages to manage tsconfig.json options with UI:
