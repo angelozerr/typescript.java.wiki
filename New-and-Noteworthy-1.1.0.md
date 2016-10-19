@@ -4,10 +4,13 @@ Here's a list of the most noteworthy things in the typescript.java `1.1.0` relea
 
 ## TypeScript 2.0.3
 
-[TypeScript 2.0.3](https://github.com/Microsoft/TypeScript/releases/tag/v2.0.3) is available as embed TypeScript. To use it, go to the project preferences `TypeScript / Server`:
+[TypeScript 2.0.3](https://github.com/Microsoft/TypeScript/releases/tag/v2.0.3) is available as embed TypeScript. To use it, go to the project preferences `TypeScript / Runtime`:
 
-![Use TypeScript 2 As Server](images/UseTypeScript2AsServer.png)
+![Choose TypeScript Version](images/ChooseTypeScriptVersion.png)
 
+You can access to this preference too with the tsconfig.json editor. The compiler section gives you the capability to **see and choose** your `TypeScript version` and `nodejs` executable:
+
+![Change TypeScript version](images/TSConfigEditorChangeTypeScriptVersion.png)
 
 ## JSX Editor
 
@@ -73,10 +76,6 @@ The `TypeScript Outline` is filled with `navbar` tsserver command:
  * `Overview` page
  
 ![Overview page](images/TSConfigEditorOverviewPage.png)
-
-The compiler section gives you the capability to **see and choose** your `TypeScript version` and `nodejs` executable:
-
-![Change TypeScript version](images/TSConfigEditorChangeTypeScriptVersion.png)
  
  * `Files` page
  
