@@ -21,3 +21,9 @@ See [Installation Update Site](Installation Update Site)
 # Configuration
 
 See [Configuration](Configuration)
+
+# Demo
+
+Here a short demo about those features:
+
+![TypeScript IDE Demo](images/TypeScriptIDEDemo.gif)
