@@ -10,35 +10,30 @@ When you install TypeScript, you can benefit with:
  * the `embedded node.js` (by default) if you don't want to install node.js
  * or choose `your installed node.js`.
 
+To customize the `Node.js version` that you wish to use, you can do it with project `TypeScript / Node.js` preference page:
+
 ![Configure Node](images/ConfigureNode.png)
 
 # Configure TypeScript
 
 TypeScript IDE provides:
 
- * a server with `tsserver` for completion, hyperlink.
+ * a client which consumes with `tsserver` to provide completion, hyperlink, etc for TypeScript.
  * a compiler with `tsc` to compile `*.ts`/`*.tsx` files to `*.js`/`*.js.map` files.
 
 You can use 
 
  * the `embedded typeScript` bundle.
  * or choose your `typescript` bundle (that you can download with `npm install typescript` in your project).
- 
-## Server
 
-![Configure TypeScript Server](images/ConfigureTypeScriptServer.png)
+To customize the `TypeScript version` that you wish to use, you can do it with project `TypeScript / Runtime` preference page:
 
-## Compiler
+![Configure TypeScript Runtime](images/ConfigureTypeScriptRuntime.png)
 
-![Configure TypeScript Compiler](images/ConfigureTypeScriptCompiler.png)
+This page gives you the capability to trace request/response tsserver, which can be helpful to discovers some bugs. 
 
 Please see [TypeScript Compiler](TypeScript-Compiler) section for more information.
 
 # Configure Build Path
 
-If you wish to :
-
- * validate your ts files when you save your editor.
- * compile your ts files.
- 
- Please see [Build Path](TypeScript-BuildPath) section for more information.
+If you wish to compile, build on save, please see [Build Path](TypeScript-BuildPath) section for more information.

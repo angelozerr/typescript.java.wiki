@@ -24,6 +24,6 @@ See [Configuration](Configuration)
 
 # Demo
 
-Here a short demo about those features:
+Here a short demo with [TypeScript Editor](Editor-Features) and [TypeScript Compiler](TypeScript-Compiler) features :
 
 ![TypeScript IDE Demo](images/TypeScriptIDEDemo.gif)

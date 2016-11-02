@@ -97,13 +97,7 @@ You can search quickly classes, methods, etc with the `Quick Outline` available 
 Please note that this quick outline share the same TypeScript elements than Outline. It is filled when Outline is filled.
 
 ## Validation
-
-### Properties
-
-typescript.java provides a WTP `TypeScript Validator`:
-
-![WTP Validator](images/TypeScriptValidationWTPProperties.png)
-
+ 
 ### As you type
 
 By default you can see TypeScript, JavaScript errors when you are typing :
@@ -112,18 +106,6 @@ By default you can see TypeScript, JavaScript errors when you are typing :
 
 ### Problem view
 
-If you need to display errors in the problem view:
+When you activate compile/build on save, you will see problem with TypeScritpt compilation:
 
 ![TypeScript Problem View](images/TypeScriptValidationProblemView.png)
-
-you can do that with:
-
- * at hand with `Validate` contextual menu:
- 
- ![Validate menu](images/TypeScriptValidationValidateMenu.png)
- 
- * when you save your file by activating `Validation Builder`
- 
- ![Validation Builder](images/TypeScriptValidationValidateBuilder.png)
- 
-Please note that those features are a part of WTP. If you need improvement, please post your issue to eclipse WTP bugzilla.

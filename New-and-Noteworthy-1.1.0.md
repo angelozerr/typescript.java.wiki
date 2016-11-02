@@ -1,10 +1,10 @@
 # New and Noteworthy 1.1.0
 
-Here's a list of the most noteworthy things in the typescript.java `1.1.0` release which is available for download since ?. You can see [issues for 1.1.0](https://github.com/angelozerr/typescript.java/milestones/1.1.0) 
+Here's a list of the most noteworthy things in the typescript.java `1.1.0` release which is available for download since 01/11/2016. You can see [issues for 1.1.0](https://github.com/angelozerr/typescript.java/milestones/1.1.0) 
 
-## TypeScript 2.0.3
+## TypeScript 2.0.6
 
-[TypeScript 2.0.3](https://github.com/Microsoft/TypeScript/releases/tag/v2.0.3) is available as embed TypeScript. To use it, go to the project preferences `TypeScript / Runtime`:
+[TypeScript 2.0.6](https://github.com/Microsoft/TypeScript/releases/tag/v2.0.6) is available as embed TypeScript. To use it, go to the project preferences `TypeScript / Runtime`:
 
 ![Choose TypeScript Version](images/ChooseTypeScriptVersion.png)
 

@@ -32,7 +32,6 @@ If you are in this case, you must configure `Build Path` by setting where your(s
 
  * [TypeScript Nature`](#typescript-nature).
  * [Compilation](#compilation)
- * [Validation](#validation)
 
 Here a demo with add/remove `Build Path`:
 
@@ -61,7 +60,3 @@ TODO : manage default build path with UI preferences to add other default folder
 ## Compilation
 
 TODO: working on this issue.
-
-## Validation
-
-Working but I think more and more to remove WTP Validator which is very slow because it loop for the whole files of the project when "Validation Builder" is activated.

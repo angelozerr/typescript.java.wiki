@@ -1,20 +1,26 @@
 # Installation - Update Site
 
-TypeScript IDE provides 2 Update Site for install it :
+`TypeScript IDE` provides 2 Update Sites to install it :
 
- * use http://oss.opensagres.fr/typescript.ide/1.0.0/ if you wish to install the last release of TypeScript IDE.
- * http://oss.opensagres.fr/typescript.ide/1.1.0-SNAPSHOT/ if you wish to install the current version of TypeScript IDE which is not released. 
+ * use http://oss.opensagres.fr/typescript.ide/1.1.0/ if you wish to install the last release of TypeScript IDE.
+ * http://oss.opensagres.fr/typescript.ide/1.2.0-SNAPSHOT/ if you wish to install the current version of TypeScript IDE which is not released. 
 
 If you wish to use Angular2 Eclipse, please read [here](https://github.com/angelozerr/angular2-eclipse/wiki/Getting-Started).
 
-## 1.1.0-SNAPSHOT (snapshot)
+## 1.2.0-SNAPSHOT (snapshot)
 
-Update site for 1.1.0-SNAPSHOT is available at http://oss.opensagres.fr/typescript.ide/1.1.0-SNAPSHOT/
+Update site for `1.2.0-SNAPSHOT` is available at http://oss.opensagres.fr/typescript.ide/1.2.0-SNAPSHOT/
+
+See [New and Noteworthy](New-and-Noteworthy-1.2.0) for more information.
+
+## 1.1.0 at 01/11/2016 (released)
+
+Update site for `1.1.0` is available at http://oss.opensagres.fr/typescript.ide/1.1.0/
 
 See [New and Noteworthy](New-and-Noteworthy-1.1.0) for more information.
 
 ## 1.0.0 at 23/08/2016 (released)
 
-Update site for 1.0.0 is available at http://oss.opensagres.fr/typescript.ide/1.0.0/
+Update site for `1.0.0` is available at http://oss.opensagres.fr/typescript.ide/1.0.0/
 
 See [New and Noteworthy](New-and-Noteworthy-1.0.0) for more information.
