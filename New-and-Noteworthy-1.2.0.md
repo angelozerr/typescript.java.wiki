@@ -1,3 +1,31 @@
 # New and Noteworthy 1.2.0
 
 Here's a list of the most noteworthy things in the typescript.java `1.2.0` release which is available for download since ?. You can see [issues for 1.2.0](https://github.com/angelozerr/typescript.java/milestones/1.2.0)
+
+# TextMate
+
+By default, The syntax coloring of the [TypeScript Editor](Editor-Features) is very basic: 
+
+![NoText MateSyntax Coloring](images/NoTextMateSyntaxColoring.png)
+
+You can now have advanced syntax coloring like this:
+
+![TextMate Syntax Coloring Light](images/TextMateSyntaxColoringLight.png)
+
+To benefit with this advanced syntax coloring, you must activate TextMate support:
+
+![TextMate Preferences](images/TextMatePreferences.png)
+
+Here a sample with JSX:
+
+![TextMate Syntax Coloring Light JSX](images/TextMateSyntaxColoringLightJSX.png) 
+
+If you activate `Dark` theme:
+
+![TextMate Preferences](images/AppearancePreferences.png)
+
+Your editor will look like this:
+
+![TextMate Syntax Coloring Dark](images/TextMateSyntaxColoringDark.png)
+
+Technically, the [TypeScript Editor](Editor-Features) consume a `TypeScript TextMate grammar` like VSCode does. It uses [textmate.java](https://github.com/angelozerr/textmate.java). This project is an experimental project and I hope [this Eclipse proposal](https://projects.eclipse.org/proposals/textmate-support-eclipse-ide-textmate4e) will be accepted . It's not perfect and there are some bugs so please give me feedback, bugs at [here](https://github.com/angelozerr/textmate.java/issues)! 
