@@ -15,6 +15,7 @@
         - [Hyperlink](Editor-Features#hyperlink)    
         - [Hover](Editor-Features#hover)
         - [Validation](Editor-Features#validation)            
+        - [Quick Fixes](Editor-CodeFixes)
         - [Code Folding](Editor-Features#code-folding)
         - [Formatting](Editor-Features#formatting)
         - [Mark Occurrences](Editor-Features#mark-occurrences)      

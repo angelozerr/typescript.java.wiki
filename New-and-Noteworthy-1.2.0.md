@@ -2,6 +2,12 @@
 
 Here's a list of the most noteworthy things in the typescript.java `1.2.0` release which is available for download since ?. You can see [issues for 1.2.0](https://github.com/angelozerr/typescript.java/milestones/1.2.0)
 
+# TypeScript 2.1.4
+
+TypeScript `2.1.4` is available as embedded TypeScript. You can benefit with `2.1.4` like completion on path:
+
+![TypeScript Completion On Path](images/TypeScriptCompletionOnPath.png)
+
 # TextMate
 
 By default, The syntax coloring of the [TypeScript Editor](Editor-Features) is very basic: 
@@ -29,3 +35,11 @@ Your editor will look like this:
 ![TextMate Syntax Coloring Dark](images/TextMateSyntaxColoringDark.png)
 
 Technically, the [TypeScript Editor](Editor-Features) consume a `TypeScript TextMate grammar` like VSCode does. It uses [textmate.java](https://github.com/angelozerr/textmate.java). This project is an experimental project and I hope [this Eclipse proposal](https://projects.eclipse.org/proposals/textmate-support-eclipse-ide-textmate4e) will be accepted . It's not perfect and there are some bugs so please give me feedback, bugs at [here](https://github.com/angelozerr/textmate.java/issues)! 
+
+# Quick fixes
+
+Quick fixes are now available since `TypeScript 2.1.4` provides the `code fixes` feature. Here a sample with TypeScript 2.2-dev which provides `import code fix`:
+
+![Import](images/CodeFixImport.gif)
+
+See [Editor CodeFixes](Editor-CodeFixes) to see the available `code fixes`.  

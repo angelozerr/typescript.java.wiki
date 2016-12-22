@@ -109,3 +109,7 @@ By default you can see TypeScript, JavaScript errors when you are typing :
 When you activate compile/build on save, you will see problem with TypeScritpt compilation:
 
 ![TypeScript Problem View](images/TypeScriptValidationProblemView.png)
+
+### Code fixes
+
+Since `TypeScript 2.1.4`, TypeScript provides [several code fixes](Editor-CodeFixes)
