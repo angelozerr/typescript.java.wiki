@@ -43,3 +43,9 @@ Quick fixes are now available since `TypeScript 2.1.4` provides the `code fixes`
 ![Import](images/CodeFixImport.gif)
 
 See [Editor CodeFixes](Editor-CodeFixes) to see the available `code fixes`.  
+
+# Open Implementation
+
+Since `TypeScript 2.1.0`, TypeScript provides `Open implementation` feature that you can use with `Ctrl+T`:
+
+![TypeScript Open Implementation](images/OpenImplementationDemo.gif)

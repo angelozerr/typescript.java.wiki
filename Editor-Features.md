@@ -34,6 +34,12 @@ You can import, update templates with `JavaScript / TypeScript / Editor / Templa
 
 ![TypeScript hyperlink](images/TypeScriptHyperlink.png)
 
+## Open Implementation
+
+Since `TypeScript 2.1.0`, TypeScript provides `Open implementation` feature that you can use with `Ctrl+T`:
+
+![TypeScript Open Implementation](images/OpenImplementationDemo.gif)
+
 ## Code Folding
 
 TypeScript editor content can be folded. For having good performance, the folding strategy doesn't use the TypeScript AST (to fold function, etc) but fold the code according the indentation (like VSCode):
