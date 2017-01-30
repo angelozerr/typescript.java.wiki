@@ -52,4 +52,8 @@ Since `TypeScript 2.1.0`, TypeScript provides `Open implementation` feature that
 
 # Automatic Type Acquisition (ATA)
 
+Here a basic demo with `Automatic Type Acquisition (ATA)`:
+
+![ATA Demo](images/ATADemo.gif)
+
 See [ATA](ATA) for more information.

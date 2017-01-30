@@ -40,6 +40,10 @@ You can:
 
 ## Demo
 
+Here a basic demo with ATA:
+
+![ATA Demo](images/ATADemo.gif)
+
 You can try `enable ATA` with a little project.
 
  * activate telemtry (not required) with [Preferences](#preferences).
