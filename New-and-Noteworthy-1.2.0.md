@@ -49,3 +49,7 @@ See [Editor CodeFixes](Editor-CodeFixes) to see the available `code fixes`.
 Since `TypeScript 2.1.0`, TypeScript provides `Open implementation` feature that you can use with `Ctrl+T`:
 
 ![TypeScript Open Implementation](images/OpenImplementationDemo.gif)
+
+# Automatic Type Acquisition (ATA)
+
+See [ATA](ATA) for more information.
