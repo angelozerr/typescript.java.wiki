@@ -36,7 +36,7 @@ This feature is called [Automatic Type Acquisition](https://code.visualstudio.co
 You can:
 
  * disable ATA.
- * enable telemtry to log in an Eclipse console the installed packages. It's helpful to understand problems.
+ * enable telemetry to log in an Eclipse console the installed packages. It's helpful to understand problems.
 
 ## Demo
 
@@ -46,7 +46,7 @@ Here a basic demo with ATA:
 
 You can try `enable ATA` with a little project.
 
- * activate telemtry (not required) with [Preferences](#preferences).
+ * activate telemetry (not required) with [Preferences](#preferences).
  * create a `tsconfig.json` like this:
 ```json
 {
