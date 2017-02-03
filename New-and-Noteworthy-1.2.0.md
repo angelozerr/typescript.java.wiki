@@ -2,9 +2,9 @@
 
 Here's a list of the most noteworthy things in the typescript.java `1.2.0` release which is available for download since ?. You can see [issues for 1.2.0](https://github.com/angelozerr/typescript.java/milestones/1.2.0)
 
-# TypeScript 2.1.5
+# TypeScript 2.1.5 & 2.2.0
 
-TypeScript `2.1.5` is available as embedded TypeScript. You can benefit with `2.1.5` like completion on path:
+TypeScript `2.1.5` and `2.2.0` is available as embedded TypeScript. You can benefit with `2.1.5` like completion on path:
 
 ![TypeScript Completion On Path](images/TypeScriptCompletionOnPath.png)
 
