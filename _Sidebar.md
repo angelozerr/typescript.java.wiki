@@ -26,7 +26,8 @@
     - [Compiler](TypeScript-Compiler)
     - [Debugging](TypeScript-Debugging)    
     - [Project Explorer](Project-Explorer)
-    - [ATA](ATA)            
+    - [ATA](ATA)
+    - [TypeScript Plugins](TypeScript-Plugins)            
 - **New and Noteworthy**
     - [1.2.0](New-and-Noteworthy-1.2.0)
     - [1.1.0](New-and-Noteworthy-1.1.0)
