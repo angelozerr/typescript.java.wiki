@@ -40,11 +40,19 @@ Technically, the [TypeScript Editor](Editor-Features) consume a `TypeScript Text
 
 ## Quick fixes
 
-Quick fixes are now available since `TypeScript 2.1.4` provides the `code fixes` feature. Here a sample with TypeScript 2.2-dev which provides `import code fix`:
+Quick fixes are now available since `TypeScript 2.1.4` provides the `code fixes` feature. Here a sample with `TypeScript 2.2.0` which provides `import code fix`:
 
 ![Import](images/CodeFixImport.gif)
 
 See [Editor CodeFixes](Editor-CodeFixes) to see the available `code fixes`.  
+
+## tslint integration
+
+[tslint](https://github.com/palantir/tslint) integration works now with [TypeScript Plugins](TypeScript-Plugins). The `tslint` validation can be done when you are `typing in the editor` or when you `compile` TypeScript.
+
+![tslint demo](images/TslintDemo.gif)
+
+See [TypeScript Plugins](TypeScript-Plugins) section to enable tslint.
 
 ## Open Implementation
 
