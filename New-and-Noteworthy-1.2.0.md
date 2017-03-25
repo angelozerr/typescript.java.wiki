@@ -36,7 +36,7 @@ Your editor will look like this:
 
 ![TextMate Syntax Coloring Dark](images/TextMateSyntaxColoringDark.png)
 
-Technically, the [TypeScript Editor](Editor-Features) consume a `TypeScript TextMate grammar` like VSCode does. It uses [textmate.java](https://github.com/angelozerr/textmate.java). This project is an experimental project and I hope [this Eclipse proposal](https://projects.eclipse.org/proposals/textmate-support-eclipse-ide-textmate4e) will be accepted . It's not perfect and there are some bugs so please give me feedback, bugs at [here](https://github.com/angelozerr/textmate.java/issues)! 
+Technically, the [TypeScript Editor](Editor-Features) consume a `TypeScript TextMate grammar` like VSCode does. It uses [TM4E - TextMate support in Eclipse IDE](https://projects.eclipse.org/projects/technology.tm4e) which is an experimental project. It's not perfect and there are some bugs so please give us feedback, bugs at [here](https://github.com/eclipse/tm4e/issues)! 
 
 ## Quick fixes
 
