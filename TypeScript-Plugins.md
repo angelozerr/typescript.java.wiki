@@ -9,7 +9,7 @@
 
 Here the step to enable tslint:
 
- * activate [tsserver-plugins](https://github.com/angelozerr/tsserver-plugins) if you are consuming TypeScript < 2.3.
+ * activate [tsserver-plugins](https://github.com/angelozerr/tsserver-plugins) if you are consuming TypeScript < 2.2.1.
  
 ![](images/TSLintLanguageServiceEnableTsserverPlugins.png)
 
