@@ -2,6 +2,23 @@
 
 Here's a list of the most noteworthy things in the typescript.java `1.3.0` release which is available for download since ?. You can see [issues for 1.3.0](https://github.com/angelozerr/typescript.java/milestones/1.3.0)
 
+# CodeLens
+
+`CodeLens` can be available to see `references` an d`implementation` inside the TypeScript editor:
+
+![TypeScript CodeLens Demo](images/TypeScriptCodeLensDemo.gif)
+
+See [here](Editor-CodeLens) for more informations.
+
+Pay attention, it's not perfect, there are some limitations:
+
+ * lens doesn't work for the first line of the editor
+ * if tsserver is not available after 5 seconds, CodeLens will not work. Please update the text editor to refresh teh compute of the CodeLens.
+
+# Refactoring rename
+
+TODO : add demo
+
 # Severity
 
 Since `tslint 5.0.0`, severity can be customized per rule. Severities are now supported inside the TypeScript Editor by using the [tslint-language-service](https://github.com/angelozerr/tslint-language-service).

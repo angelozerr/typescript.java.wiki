@@ -17,6 +17,7 @@
         - [Validation](Editor-Features#validation)            
         - [Quick Fixes](Editor-CodeFixes)
         - [Code Folding](Editor-Features#code-folding)
+        - [Code Lens](Editor-CodeLens)
         - [Formatting](Editor-Features#formatting)
         - [Mark Occurrences](Editor-Features#mark-occurrences)      
         - [Find References](Editor-Features#find-references)
