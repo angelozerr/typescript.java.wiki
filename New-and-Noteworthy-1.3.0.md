@@ -42,6 +42,12 @@ Here a tslint.json example which configure "quotemark" rule with "warning" sever
 }
 ```
 
+# Completion context info
+
+The TypeScript completion context info which displays details of completion, now uses TextMate to colorize the detail:
+
+![TypeScript Completion Context Info](images/TypeScriptCompletionContextInfo.png)
+
 # Compare
 
 Before 
