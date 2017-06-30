@@ -21,6 +21,7 @@
         - [Formatting](Editor-Features#formatting)
         - [Mark Occurrences](Editor-Features#mark-occurrences)      
         - [Find References](Editor-Features#find-references)
+        - [Refactoring](Editor-Features#refactoring)
         - [Outline](Editor-Features#outline)
       - [tsconfig.json Editor](TSConfig-Editor-Features)        
       - [tslint.json Editor](TSLint-Editor-Features)      

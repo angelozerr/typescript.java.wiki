@@ -119,3 +119,21 @@ When you activate compile/build on save, you will see problem with TypeScritpt c
 ### Code fixes
 
 Since `TypeScript 2.1.4`, TypeScript provides [several code fixes](Editor-CodeFixes)
+
+## Refactoring
+
+# Refactoring
+
+## Rename
+
+You can rename TypeScript symbol:
+
+![Rename Demo](images/RenameDemo.gif)
+
+## Refactoring Support
+
+Since TypeScript 2.4.1, tsserver provides a refactoring support which will be improved in each TypeScript version. TypeScript 2.4.1 provides one Refactoring support available only for JavaScript file:
+
+![Convert to ES5 class](images/RefactoringSupportConvertToES5ClassDemo.gif)
+
+This refactoring support is available with Menu / Refactoring. In the future we will have more support.

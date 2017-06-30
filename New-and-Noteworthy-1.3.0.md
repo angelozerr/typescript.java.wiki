@@ -15,9 +15,21 @@ Pay attention, it's not perfect, there are some limitations:
  * lens doesn't work for the first line of the editor
  * if tsserver is not available after 5 seconds, CodeLens will not work. Please update the text editor to refresh teh compute of the CodeLens.
 
-# Refactoring rename
+# Refactoring
 
-TODO : add demo
+## Rename
+
+You can rename TypeScript symbol:
+
+![Rename Demo](images/RenameDemo.gif)
+
+## Refactoring Support
+
+Since TypeScript 2.4.1, tsserver provides a refactoring support which will be improved in each TypeScript version. TypeScript 2.4.1 provides one Refactoring support available only for JavaScript file:
+
+![Convert to ES5 class](images/RefactoringSupportConvertToES5ClassDemo.gif)
+
+This refactoring support is available with Menu / Refactoring. In the future we will have more support.
 
 # Severity
 
