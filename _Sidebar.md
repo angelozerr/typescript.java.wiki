@@ -7,6 +7,8 @@
       - [Build Path](TypeScript-BuildPath)    
       - [TypeScript](Configuration#configure-typescript)
       - [Node.js](Configuration#configure-nodejs)
+    - **Wizards**
+      - [New TypeScript Project](TypeScript-Wizards#project)   
     - **Editors**
       - [JSX Editor](JSX-Editor-Features)    
       - [TypeScript Editor](Editor-Features)
