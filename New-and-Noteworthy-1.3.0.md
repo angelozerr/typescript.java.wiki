@@ -53,12 +53,29 @@ Here a tslint.json example which configure "quotemark" rule with "warning" sever
 	}
 }
 ```
+# Markdown comments support & TextMate
 
-# Completion context info
+`Completion context info` and `Hover` parses `comments` with `MarkDown parser` and uses `TextMate` support to colorize code.
+
+## Hover
+
+Here a sample with hover of comments which contains ts code:
+
+![TypeScript Hover TextMate](images/TypeScriptHoverTextMate.png)
+
+## Completion context info
 
 The TypeScript completion context info which displays details of completion, now uses TextMate to colorize the detail:
 
 ![TypeScript Completion Context Info](images/TypeScriptCompletionContextInfo.png)
+
+
+# Multi Hyperlink
+
+You can see list of hyperlink (file name and line number) when there are several definitions:
+
+![Multi Hyperlink](images/TypeScriptMultiHyperlink.png)
+
 
 # Compare
 
