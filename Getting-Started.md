@@ -1,22 +1,37 @@
-# Why TypeScript IDE?
+# TypeScript IDE
 
-It exists 2 famous `Eclipse TypeScript` which works well:
+`TypeScript IDE` is a set of Eclipse Plugins for [TypeScript](https://github.com/Microsoft/TypeScript) which provide the following features:
 
- * [TypEcs](http://typecsdev.com/).
- * [Eclipse TypeScript](https://github.com/palantir/eclipse-typescript).
- 
-So why developing an another Eclipse plugin for [TypeScript](https://www.typescriptlang.org/). What is the difference between [typescript.java](https://github.com/angelozerr/typescript.java) and those 2 existing plugins? The main motivation is to support [Angular2](https://angular.io/) inside Eclipse which uses [tsconfig.json](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) with [Angular2 Eclipse](https://github.com/angelozerr/angular2-eclipse).
-
-Please read [Why TypeScript IDE?](Why-TypeScript-IDE) for more information.
-
-`TypeScript IDE` provides 2 main features:
-
- * a [TypeScript Editor](Editor-Features) which provides TypeScript completion, validation hover, etc for TypeScript files (`*.ts`), JSX files (`*.jsx`/`*.tsx`) and even simple JavaScript file since TypeScript 1.8 supports it (Salsa).
- * a [TypeScript Compiler](TypeScript-Compiler) to [compile on save](TypeScript-Compiler#compile-on-save), or [build on save](TypeScript-Compiler#build-on-save) TypeScript `*.ts`/`*.tsx` files to emited `*.js`/`*.js.map` files
+  - Wizards:
+    - [New TypeScript Project](TypeScript-Wizards#project)   
+  - Editors:
+    - [JSX Editor](JSX-Editor-Features)    
+    - [TypeScript Editor](Editor-Features)
+      - [Completion](Editor-Features#completion)
+      - [Templates](Editor-Features#templates)        
+      - [Hyperlink](Editor-Features#hyperlink)    
+      - [Hover](Editor-Features#hover)
+      - [Validation](Editor-Features#validation)            
+      - [Quick Fixes](Editor-CodeFixes)
+      - [Code Folding](Editor-Features#code-folding)
+      - [Code Lens](Editor-CodeLens)
+      - [Formatting](Editor-Features#formatting)
+      - [Mark Occurrences](Editor-Features#mark-occurrences)      
+      - [Find References](Editor-Features#find-references)
+      - [Refactoring](Editor-Features#refactoring)
+      - [Outline](Editor-Features#outline)
+    - [tsconfig.json Editor](TSConfig-Editor-Features)        
+    - [tslint.json Editor](TSLint-Editor-Features)      
+  - [Compile on save](TypeScript-Compiler)
+  - [Debugging](TypeScript-Debugging)    
+  - [Project Explorer](Project-Explorer)
+  - [ATA](ATA)
 
 # Installation
 
-See [Installation Update Site](Installation Update Site)
+To install `TypeScript IDE` please read [Installation Update Site](Installation-Update-Site) and use [New TypeScript Project](TypeScript-Wizards#project) to create quickly a TypeScript project:
+
+![](images/NewTypeScriptProjectWizardDemo.gif)
 
 # Configuration
 

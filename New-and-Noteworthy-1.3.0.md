@@ -1,6 +1,6 @@
 # New and Noteworthy 1.3.0
 
-Here's a list of the most noteworthy things in the typescript.java `1.3.0` release which is available for download since ?. You can see [issues for 1.3.0](https://github.com/angelozerr/typescript.java/milestones/1.3.0)
+Here's a list of the most noteworthy things in the typescript.java `1.3.0` release which is available for download since 09/07/2017. You can see [issues for 1.3.0](https://github.com/angelozerr/typescript.java/milestones/1.3.0)
 
 # CodeLens
 
@@ -93,4 +93,14 @@ The New TypeScript ptoject wizard gives the capability to create quickly a TypeS
 
 ![](images/NewTypeScriptProjectWizardDemo.gif)
 
-  
+# TypeScript Debugging 
+
+`Eclipse JEE Oxygen` provides now SourceMap debugging support (see bug [487465](https://bugs.eclipse.org/bugs/show_bug.cgi?id=487465)) with JSDT Debugger with classic `Run / Debug as`. 
+
+![](images/DebugAs.png)
+
+If you use `Eclipse JEE Oxygen`, you can run/debug TypeScript with `Eclipse JEE Oxygen` if *.js.map SourceMap files is generated.
+
+See [TypeScript Debugging](TypeScript-Debugging) section for more information.
+
+The JSDT SourceMap debugging support is not perfect, but it starts working. Please create bugs at Eclipse bugzilla JSDT.

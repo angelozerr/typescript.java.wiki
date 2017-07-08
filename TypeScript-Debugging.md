@@ -1,6 +1,11 @@
 # TypeScript Debugging
 
-TypeScript IDE doesn't provide a debugging feature, but you can 
+`Eclipse JEE Oxygen` provides SourceMap debugging support (see bug [487465](https://bugs.eclipse.org/bugs/show_bug.cgi?id=487465)) with JSDT Debugger with classic `Run / Debug as`. 
 
- * install [Webclipse](https://www.genuitec.com/products/webclipse/) which provides a debugger for TypeScript.
- * JSDT debugger when it will support TypeScript debugging. See https://bugs.eclipse.org/bugs/show_bug.cgi?id=487465
+![](images/DebugAs.png)
+
+If you use `Eclipse JEE Oxygen`, you can run/debug TypeScript with `Eclipse JEE Oxygen` if *.js.map SourceMap files is generated.
+
+The JSDT SourceMap debugging support is not perfect, but it starts working. Please create bugs at Eclipse bugzilla JSDT.
+
+You can  too install [Webclipse](https://www.genuitec.com/products/webclipse/) which provides a debugger for TypeScript.
