@@ -11,13 +11,13 @@ You can install `TypeScript IDE` with 3 means:
 `TypeScript IDE` provides 2 Update Sites to install it :
 
  * use http://oss.opensagres.fr/typescript.ide/1.3.0/ if you wish to install the last release of TypeScript IDE.
- * http://oss.opensagres.fr/typescript.ide/1.4.0-SNAPSHOT/ if you wish to install the current version of TypeScript IDE which is not released. 
+ * http://oss.opensagres.fr/typescript.ide/snapshots/ if you wish to install the current version of TypeScript IDE which is not released. 
 
 If you wish to use Angular Eclipse, please read [here](https://github.com/angelozerr/angular-eclipse/wiki/Getting-Started).
 
 ## 1.4.0-SNAPSHOT (snapshot)
 
-Update site for `1.4.0-SNAPSHOT` is available at http://oss.opensagres.fr/typescript.ide/1.4.0-SNAPSHOT/
+Update site for `1.4.0-SNAPSHOT` is available at http://oss.opensagres.fr/typescript.ide/snapshots/
 
 See [New and Noteworthy](New-and-Noteworthy-1.4.0) for more information.
 
