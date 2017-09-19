@@ -31,7 +31,8 @@
     - [Debugging](TypeScript-Debugging)    
     - [Project Explorer](Project-Explorer)
     - [ATA](ATA)
-    - [TypeScript Plugins](TypeScript-Plugins)            
+    - [TypeScript Plugins](TypeScript-Plugins) 
+    - [Development Environment Setup (Without Maven)](Development-environment-setup-(without-Maven))           
 - **New and Noteworthy**
 	- [1.4.0](New-and-Noteworthy-1.4.0)
 	- [1.3.0](New-and-Noteworthy-1.3.0)
