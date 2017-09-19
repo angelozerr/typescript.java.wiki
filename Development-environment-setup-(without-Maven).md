@@ -12,3 +12,7 @@ This is not a guide to build TypeScript IDE, to build it you need to setup Tycho
 9. Create a new Target Platform and add the Web Tools plugins.
 10. Ignore all Maven related errors.
 11. Create a Run Configuration with an Eclipse Application and all the plugins in the workspace.
+
+You can read more on this issue:
+
+https://github.com/angelozerr/typescript.java/issues/60
